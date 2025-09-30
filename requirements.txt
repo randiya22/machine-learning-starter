@@ -2,3 +2,4 @@ jupyter
 scikit-learn
 pandas
 matplotlib
+jupyterlab

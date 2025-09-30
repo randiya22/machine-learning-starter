@@ -17,9 +17,9 @@ A machine learning project starter with notebooks, structured source code, and c
    source venv/bin/activate
    \`\`\`
 
-2. Start notebook:
+2. Start JupyterLab:
    \`\`\`bash
-   jupyter notebook
+   jupyter lab
    \`\`\`
 
 3. Install packages:
